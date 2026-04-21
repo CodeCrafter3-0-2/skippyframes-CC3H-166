@@ -16,7 +16,7 @@ Built with modern web technologies, it provides a fast and accessible way to pro
 
 ```bash
 git clone https://github.com/sanchit-dhir/CodeCrafter3-0-2/skippyframes.git
-cd cam-rig-studio
+cd skippyframes
 npm install
 npm start
 ```
